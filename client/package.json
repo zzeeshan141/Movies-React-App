@@ -1,5 +1,6 @@
 {
   "name": "client",
+  "homepage": "https://zzeeshan141.github.io/Movies-React-App"
   "version": "0.1.0",
   "private": true,
   "dependencies": {
